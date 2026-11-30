@@ -15,6 +15,7 @@
     "@astrojs/sitemap": "^3.7.3",
     "@fontsource-variable/jetbrains-mono": "^5.2.8",
     "@fontsource-variable/montserrat": "^5.2.8",
+    "@fontsource-variable/playfair-display": "^5.3.0",
     "@iconify-json/heroicons": "^1.2.3",
     "@tailwindcss/vite": "^4.3.1",
     "astro": "^6.4.7",
