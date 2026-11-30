@@ -13,7 +13,7 @@ import heroImage from "../assets/hero/hero-study.png";
 
 const categories = (await getCollection("categories")).filter((c) => !c.data.parent).sort((a, b) => a.data.order - b.data.order);
 const courses = await getCollection("courses");
-const catalogIds = ["prl-peluqueria-estetica", "prl-basico-peluqueria", "cejas-pestanas"];
+const catalogIds = ["unas-esmera", "cejas-pestanas", "micropigmentacion"];
 const featuredCourses = catalogIds.map((id) => courses.find((c) => c.id === id)).filter((c) => c !== undefined);
 
 const courseCountByCategory = new Map<string, number>();
@@ -44,8 +44,8 @@ const delayStyle = (index: number, step = 80) => `--reveal-delay: ${index * step
 ---
 
 <Layout
-  title="Esmera Online — Hazte profesional en lo que te apasiona"
-  description="Formación online con tutor propio, tutorías semanales y certificado incluido. Prevención de riesgos laborales, imagen personal y más."
+  title="Esmera Online — Formación en Imagen Personal Online"
+  description="Fórmate en uñas, cejas y pestañas o micropigmentación desde casa. Tutor incluido, tutorías semanales y certificado profesional. El referente online en imagen personal."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white pt-4 pb-20 sm:py-28">
