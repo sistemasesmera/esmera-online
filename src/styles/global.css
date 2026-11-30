@@ -2,11 +2,10 @@
 @plugin "@tailwindcss/typography";
 
 @import "@fontsource-variable/montserrat";
-@import "@fontsource-variable/playfair-display";
 
 @theme {
   --font-sans: "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Playfair Display Variable", Georgia, serif;
+  --font-display: "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, "SF Mono", monospace;
 
   /* Brand teal, derived from the two reference colors #75bcb1 / #5ba099 */
