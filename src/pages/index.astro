@@ -212,6 +212,52 @@ const delayStyle = (index: number, step = 80) => `--reveal-delay: ${index * step
     </Container>
   </section>
 
+  <!-- Especialidades -->
+  <section class="py-24">
+    <Container>
+      <div data-reveal class="mx-auto max-w-2xl text-center">
+        <Eyebrow>Especialidades</Eyebrow>
+        <h2 class="mt-3 font-display text-3xl font-semibold text-ink-900 sm:text-4xl">¿En qué quieres especializarte?</h2>
+        <p class="mt-4 text-base leading-relaxed text-ink-500">Elige tu área y empieza desde cero o perfecciona tus técnicas con tutor incluido.</p>
+      </div>
+
+      <div class="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-3">
+        {
+          categories.map((category, index) => {
+            const count = courseCountByCategory.get(category.id) ?? 0;
+            const gradients = [
+              "from-rose-50 to-pink-100 hover:from-rose-100 hover:to-pink-200",
+              "from-violet-50 to-purple-100 hover:from-violet-100 hover:to-purple-200",
+              "from-amber-50 to-orange-100 hover:from-amber-100 hover:to-orange-200",
+            ];
+            const accents = ["text-rose-600", "text-violet-600", "text-amber-600"];
+            const borders = ["border-rose-200", "border-violet-200", "border-amber-200"];
+            return (
+              <div data-reveal style={delayStyle(index)}>
+                <a
+                  href={`/categorias/${category.id}`}
+                  class={`group flex h-full flex-col rounded-2xl border bg-gradient-to-br p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink-900/8 ${gradients[index % 3]} ${borders[index % 3]}`}
+                >
+                  <span class={`text-xs font-bold uppercase tracking-widest ${accents[index % 3]}`}>
+                    {count} cursos
+                  </span>
+                  <h3 class="mt-3 font-display text-2xl font-bold text-ink-900">{category.data.name}</h3>
+                  <p class="mt-3 flex-1 text-sm leading-relaxed text-ink-500">{category.data.description}</p>
+                  <span class={`mt-6 inline-flex items-center gap-1.5 text-sm font-semibold transition-gap duration-200 ${accents[index % 3]}`}>
+                    Ver cursos
+                    <svg class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            );
+          })
+        }
+      </div>
+    </Container>
+  </section>
+
   <!-- Cursos destacados -->
   <section class="bg-ink-50/60 py-24">
     <Container>
