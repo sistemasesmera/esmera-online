@@ -115,19 +115,6 @@ type IconName = "sparkles" | "shield" | "megaphone" | "award" | "users" | "brief
     </nav>
 
     <div class="hidden items-center gap-3 lg:flex">
-      <Search />
-      <span class="h-6 w-px bg-white/20" aria-hidden="true" />
-      <a
-        href="https://aulavirtual.esmeraonline.com"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-1.5 rounded-lg px-4 py-2.5 text-sm font-semibold text-white/90 ring-1 ring-inset ring-white/25 transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/10 hover:text-white hover:ring-white/40 active:translate-y-0"
-      >
-        Aula Virtual
-        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-          <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
       <Button href="javascript:void(0)" variant="secondary" class="hover:translate-y-0 hover:bg-white hover:ring-ink-200 active:scale-100" data-lead-modal-trigger>
         Habla con un asesor
       </Button>
@@ -156,25 +143,6 @@ type IconName = "sparkles" | "shield" | "megaphone" | "award" | "users" | "brief
     <div class="overflow-hidden">
       <Container class="flex flex-col gap-1 py-4">
 
-        <!-- Buscador móvil -->
-        <div class="relative mb-2">
-          <div class="flex items-center gap-2 rounded-xl border border-ink-100 bg-ink-50 px-3.5 py-2.5">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-ink-400" aria-hidden="true">
-              <circle cx="11" cy="11" r="8" />
-              <path d="M21 21l-4.35-4.35" />
-            </svg>
-            <input
-              id="search-input-mobile"
-              type="text"
-              placeholder="Buscar cursos..."
-              autocomplete="off"
-              spellcheck="false"
-              class="flex-1 bg-transparent text-sm text-ink-700 placeholder-ink-400 outline-none"
-            />
-          </div>
-          <div id="search-results-mobile" class="mt-1.5 hidden overflow-hidden rounded-xl border border-ink-100 bg-white shadow-lg"></div>
-        </div>
-
         <a href="/" class="rounded-lg px-3 py-2 text-sm font-medium text-ink-700 transition-colors duration-150 hover:bg-brand-50" data-mobile-nav-link>Inicio</a>
         <p class="px-3 pb-1 pt-2 text-xs font-semibold uppercase tracking-wide text-ink-400">Cursos</p>
         {topCategories.map((cat) => (
@@ -193,17 +161,6 @@ type IconName = "sparkles" | "shield" | "megaphone" | "award" | "users" | "brief
             {link.label}
           </a>
         ))}
-        <a
-          href="https://aulavirtual.esmeraonline.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="mt-1 flex items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-brand-700 transition-colors duration-150 hover:bg-brand-50"
-        >
-          Aula Virtual
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-            <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
         <Button href="javascript:void(0)" variant="primary" class="mt-2 w-full" data-lead-modal-trigger>
           Habla con un asesor
         </Button>

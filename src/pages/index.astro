@@ -157,7 +157,7 @@ const delayStyle = (index: number, step = 80) => `--reveal-delay: ${index * step
     <Container>
       <div data-reveal class="mx-auto max-w-2xl text-center">
         <h2 class="font-display text-3xl font-semibold text-ink-900 sm:text-4xl">
-          Formación de verdad, no solo vídeos
+          Todo lo que necesitas para trabajar como profesional
         </h2>
         <p class="mt-4 text-base leading-relaxed text-ink-500">
           Cada curso incluye tutor asignado desde el primer día, tutorías en la plataforma y certificado profesional al terminar.
@@ -205,29 +205,6 @@ const delayStyle = (index: number, step = 80) => `--reveal-delay: ${index * step
               <span class="font-mono text-sm text-brand-400">{String(index + 1).padStart(2, "0")}</span>
               <h3 class="mt-3 font-display text-base font-semibold">{step.title}</h3>
               <p class="mt-2 text-sm leading-relaxed text-ink-300">{step.description}</p>
-            </div>
-          ))
-        }
-      </div>
-    </Container>
-  </section>
-
-  <!-- Categorías -->
-  <section class="py-24">
-    <Container>
-      <div data-reveal class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-        <div>
-          <Eyebrow>Especialidades</Eyebrow>
-          <h2 class="mt-3 font-display text-3xl font-semibold text-ink-900 sm:text-4xl">Elige tu especialidad en imagen personal</h2>
-        </div>
-        <Button href="/cursos" variant="ghost">Ver todos los cursos →</Button>
-      </div>
-
-      <div class="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {
-          categories.map((category, index) => (
-            <div data-reveal style={delayStyle(index % 3)}>
-              <CategoryCard category={category} courseCount={courseCountByCategory.get(category.id) ?? 0} />
             </div>
           ))
         }
